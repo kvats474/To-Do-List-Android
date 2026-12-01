@@ -1,0 +1,9 @@
+
+<resources>
+    <color name="primary">#5146E5</color>
+    <color name="background">#F6F7FB</color>
+    <color name="card">#FFFFFF</color>
+    <color name="text_primary">#20243A</color>
+    <color name="text_secondary">#85899A</color>
+    <color name="danger">#E05260</color>
+</resources>
